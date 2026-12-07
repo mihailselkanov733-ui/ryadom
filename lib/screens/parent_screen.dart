@@ -109,10 +109,10 @@ class ParentScreen extends StatelessWidget {
               children: [
                 Row(
                   children: [
-                    const Expanded(
+                    Expanded(
                       child: Text(
-                        'ЛОЗАРТАН',
-                        style: TextStyle(
+                        intake.drug.toUpperCase(),
+                        style: const TextStyle(
                           fontSize: 10,
                           fontWeight: FontWeight.w700,
                           letterSpacing: 1.9,
@@ -136,10 +136,7 @@ class ParentScreen extends StatelessWidget {
                   ],
                 ),
                 const SizedBox(height: 10),
-                Text(
-                  intake.dose,
-                  style: serifStyle.copyWith(fontSize: 34),
-                ),
+                Text(intake.dose, style: serifStyle.copyWith(fontSize: 34)),
                 const SizedBox(height: 8),
                 Text(
                   '${intake.time} · ${intake.note} · 1 таблетка',

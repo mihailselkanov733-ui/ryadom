@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Рядом — прототип</title>
+<style>
+  :root { --ink:#17323B; --teal:#1F6F78; --coral:#C4623F; --muted:#6B7B80; --line:#DFE6E5; --sand:#F7F5F0; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--sand); color:var(--ink); font-family:"Segoe UI",Calibri,Arial,sans-serif; }
+  .wrap { max-width: 980px; margin:0 auto; padding: 32px 24px 56px; }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+  .brand { font-size:11px; font-weight:700; letter-spacing:2.4px; color:var(--teal); text-transform:uppercase; }
+  a.back { font-size:13px; color:var(--muted); text-decoration:none; }
+  h1 { font-family:Georgia,serif; font-size: clamp(34px,6vw,54px); letter-spacing:-1.4px; margin:20px 0 8px; }
+  .lead { font-size:16px; line-height:1.5; color:var(--muted); max-width:620px; margin:0 0 26px; }
+  .grid { display:grid; grid-template-columns: repeat(2, 390px); gap: 24px; justify-content:center; }
+  figure { margin:0; background:#fff; border:1px solid var(--line); border-radius:24px; padding:14px 14px 16px; }
+  .frame { width:390px; height:844px; overflow:hidden; border-radius:20px; background:#E7E1D6; }
+  iframe { width:780px; height:1688px; border:0; transform:scale(.5); transform-origin:top left; display:block; }
+  figcaption { font-size:13px; color:var(--muted); padding:12px 4px 0; line-height:1.4; }
+  figcaption b { color:var(--ink); display:block; font-size:14px; }
+  .note { max-width: 820px; margin: 26px auto 0; font-size: 13px; line-height:1.5; color:var(--muted); border-left:2px solid var(--coral); padding-left:14px; }
+  @media (max-width: 860px) {
+    .grid { display:flex; overflow-x:auto; justify-content:flex-start; padding-bottom: 12px; }
+    figure { flex:0 0 auto; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand">Рядом · прототип</div>
+    <a class="back" href="../">← На главную</a>
+  </div>
+  <h1>Четыре экрана, один сценарий</h1>
+  <p class="lead">Путь мамы — от напоминания до подтверждения. Путь дочери — от спокойной сводки до сигнала, когда он действительно нужен.</p>
+
+  <div class="grid">
+    <figure>
+      <div class="frame"><iframe src="01_parent_reminder.html" title="Экран приёма" loading="lazy"></iframe></div>
+      <figcaption><b>01 · Приём</b>Одна карточка, крупная доза, кнопка «Выпила».</figcaption>
+    </figure>
+    <figure>
+      <div class="frame"><iframe src="02_parent_confirmed.html" title="Экран подтверждения" loading="lazy"></iframe></div>
+      <figcaption><b>02 · Подтверждение</b>Спокойное «Спасибо» и следующий приём.</figcaption>
+    </figure>
+    <figure>
+      <div class="frame"><iframe src="03_child_today.html" title="Экран «Сегодня»" loading="lazy"></iframe></div>
+      <figcaption><b>03 · Сегодня</b>Статус мамы, таймлайн и недельная сводка.</figcaption>
+    </figure>
+    <figure>
+      <div class="frame"><iframe src="04_child_escalation.html" title="Сигнал о пропуске" loading="lazy"></iframe></div>
+      <figcaption><b>04 · Пропуск</b>Один сигнал с кнопками «Позвонить» и «Написать».</figcaption>
+    </figure>
+  </div>
+
+  <p class="note">Это статичный прототип интерфейса: четыре экрана показывают ключевой сценарий. Интерактивная логика и хранение данных — в Flutter-каркасе на GitHub.</p>
+</div>
+</body>
+</html>

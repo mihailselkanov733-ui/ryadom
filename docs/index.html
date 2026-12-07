@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Рядом — семейный контроль приёма лекарств</title>
+<style>
+  :root { --ink:#17323B; --teal:#1F6F78; --coral:#C4623F; --muted:#6B7B80; --line:#DFE6E5; --sand:#F7F5F0; --mint:#EAF2F1; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--sand); color:var(--ink); font-family:"Segoe UI",Calibri,Arial,sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 48px 24px 64px; }
+  .brand { font-size: 12px; font-weight:700; letter-spacing:2.6px; color:var(--teal); text-transform:uppercase; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(44px, 8vw, 76px); line-height: .98; letter-spacing:-2px; margin: 18px 0 14px; }
+  h1 span { color: var(--coral); }
+  .lead { font-size: 18px; line-height: 1.5; color: var(--muted); max-width: 640px; }
+  .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top: 28px; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; height:52px; padding:0 24px; border-radius:16px; text-decoration:none; font-weight:700; font-size:15px; }
+  .primary { background:var(--teal); color:#fff; box-shadow:0 4px 0 #155860; }
+  .secondary { border:1.5px solid var(--line); color:var(--ink); background:#fff; }
+  .grid { display:grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 48px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:22px; padding: 24px; }
+  .card .num { font-size: 11px; font-weight:700; letter-spacing:1.4px; color:var(--coral); }
+  .card h2 { font-family: Georgia, serif; font-size: 22px; margin: 8px 0 8px; }
+  .card p { font-size: 14px; line-height:1.5; color:var(--muted); margin:0 0 16px; }
+  .card a { color: var(--teal); font-weight:700; font-size:14px; text-decoration:none; border-bottom:1px solid #B9D3D0; padding-bottom:2px; }
+  .foot { margin-top: 48px; padding-top: 18px; border-top:1px solid var(--line); font-size: 13px; color: var(--muted); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">Рядом · документация продукта</div>
+  <h1>Забота без ежедневного контроля<span>.</span></h1>
+  <div class="lead">Пожилой человек подтверждает приём одной кнопкой, а близкий получает сигнал только тогда, когда приём пропущен.</div>
+  <div class="actions">
+    <a class="btn primary" href="prototype/">Открыть прототип</a>
+    <a class="btn secondary" href="https://github.com/mihailselkanov733-ui/ryadom">Репозиторий на GitHub</a>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="num">01</div>
+      <h2>Прототип</h2>
+      <p>Четыре ключевых экрана: приём, подтверждение, сводка для дочери и сигнал о пропуске.</p>
+      <a href="prototype/">Смотреть экраны →</a>
+    </div>
+    <div class="card">
+      <div class="num">02</div>
+      <h2>Бэклог</h2>
+      <p>15 задач с приоритетами, оценками и статусами. Спринт 1 уже в работе.</p>
+      <a href="https://github.com/mihailselkanov733-ui/ryadom/blob/main/docs/backlog.md">Открыть бэклог →</a>
+    </div>
+    <div class="card">
+      <div class="num">03</div>
+      <h2>Flutter-каркас</h2>
+      <p>Две роли, состояние приёма, тема и экраны. Код открыт для проверки.</p>
+      <a href="https://github.com/mihailselkanov733-ui/ryadom">Перейти в репозиторий →</a>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>Щелканов Михаил · индивидуальный проект</span>
+    <span>Промежуточная аттестация · декабрь 2026</span>
+  </div>
+</div>
+</body>
+</html>
